@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/02/11 08:28:04.000.130,=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/19 13:43:56.000.892,=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/26 10:50:05.000.841,=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/26 10:57:41.000.205,C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Merge_file\Unit1.dfm</Transaction>
+    <Transaction>2026/05/26 10:57:41.000.205,C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Merge_file\Unit1.pas</Transaction>
+    <Transaction>2026/05/26 10:58:13.000.004,C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\merge_file.dproj</Transaction>
+    <Transaction>2026/05/26 11:52:48.000.151,C:\Users\Asus\Documents\Embarcadero\Studio\Projects\merge_file.dproj=C:\Users\Asus\Documents\Embarcadero\Studio\Projects\Merge_file\merge_file.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
